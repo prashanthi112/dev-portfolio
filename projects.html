@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - Projects</title>
+  <link rel="stylesheet" href="styles/common.css" />
+  <link rel="stylesheet" href="styles/project.css" />
+</head>
+<body>
+
+<header class="mobile-header">
+  <h2 class="logo">Prashanthi</h2>
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+</header>
+
+<div class="container">
+
+  <aside class="sidebar" id="sidebar">
+    <ul>
+      <li><a href="index.html">👤 Aboutme</a></li>
+      <li><a href="skills.html">💻 Skills</a></li>
+      <li><a href="projects.html">📁 Projects</a></li>
+      <li><a href="contact.html">✉️ Contact</a></li>
+    </ul>
+  </aside>
+
+  <main class="content projects-page">
+    <h1>My Projects</h1>
+    <div class="projects-grid" id="projectsGrid"></div>
+  </main>
+
+</div>
+
+<footer>
+  <p>&copy; Prashanthi Gopineni | Portfolio </p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("active");
+  }
+
+  const projects = [
+    {
+      name: "MY-WEBSITE",
+      description: "Indian style online clothing website using HTML, CSS.",
+      GitHub:  "https://github.com/prashanthi112/MY-WEBSITE.git",
+    },
+    {
+      name: "git-for-beginners",
+      description: "Group project HTML, CSS.",
+      GitHub: "https://github.com/prashanthi112/git-for-beginners.git",
+     
+    },
+    {
+      name: "Portfolio Website",
+      description: "Personal responsive portfolio using HTML, CSS, and JavaScript.",
+      GitHub: "https://github.com/prashanthi112/MY-WEBSITE",
+    },
+    {
+      name: "Animal Zoo Website",
+      description: "Group project website using HTML and CSS and JavaScript.",
+      GitHub: "https://github.com/SuneethaBandaru/FG-AnimalZoo-GroupAssignment",
+     
+    },
+    {
+      name: "Responsive Web Game",
+      description: "Fun interactive game using modern UI techniques and HTML,CSS,JS.",
+      GitHub: "https://github.com/prashanthi112/Responsive-Web-Game",
+   
+    },
+    {
+      name: "PG Fitness Gym Website",
+      description: "Responsive gym website design using HTML,CSS.",
+      GitHub: "https://github.com/prashanthi112/PG-FITNESS-GYM",
+      
+    }
+  ];
+
+  const projectsGrid = document.getElementById("projectsGrid");
+
+  projects.forEach(project => {
+    const card = document.createElement("div");
+    card.className = "project-card";
+    card.innerHTML = `
+      <img src="${project.image}" alt="${project.name}" />
+      <div class="project-info">
+        <p>${project.description}</p>
+        <a href="${project.GitHub}" target="_blank">View on GitHub</a>
+      </div>
+    `;
+    projectsGrid.appendChild(card);
+  });
+</script>
+
+</body>
+</html>

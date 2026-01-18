@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - Skills</title>
+  <link rel="stylesheet" href="styles/common.css" />
+  <link rel="stylesheet" href="styles/skills.css" />
+</head>
+<body>
+
+<header class="mobile-header">
+  <h2 class="logo">Prashanthi</h2>
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+</header>
+
+<div class="container">
+
+  <aside class="sidebar" id="sidebar">
+    <ul>
+      <li><a href="index.html">👤 Aboutme</a></li>
+      <li><a href="skills.html">💻 Skills</a></li>
+      <li><a href="projects.html">📁 Projects</a></li>
+      <li><a href="contact.html">✉️ Contact</a></li>
+    </ul>
+  </aside>
+
+  <main class="content skills-page">
+    <h1>My Skills</h1>
+
+    <div class="skills-grid">
+      <div class="skill-card">HTML5</div>
+      <div class="skill-card">CSS3</div>
+      <div class="skill-card">JavaScript</div>
+      <div class="skill-card">Git & GitHub</div>
+      <div class="skill-card">UI/UX Basics</div>
+      <div class="skill-card">Power Platform</div>
+      <div class="skill-card">Microsoft 365</div>
+    </div>
+  </main>
+
+</div>
+
+<footer>
+ <p>&copy; Prashanthi Gopineni | Portfolio</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>

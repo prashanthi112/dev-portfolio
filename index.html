@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - Aboutme</title>
+  <link rel="stylesheet" href="styles/common.css" />
+  <link rel="stylesheet" href="styles/home.css" />
+</head>
+<body>
+
+<!-- Overlay for mobile menu -->
+<div id="overlay" class="overlay" onclick="toggleMenu()"></div>
+
+<header class="mobile-header">
+  <h2 class="logo">Prashanthi</h2>
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+</header>
+
+<div class="container">
+
+  <aside class="sidebar" id="sidebar">
+    <ul>
+      <li><a href="index.html" onclick="closeMenu()">👤 Aboutme</a></li>
+      <li><a href="skills.html" onclick="closeMenu()">💻 Skills</a></li>
+      <li><a href="projects.html" onclick="closeMenu()">📁 Projects</a></li>
+      <li><a href="contact.html" onclick="closeMenu()">✉️ Contact</a></li>
+    </ul>
+  </aside>
+
+  <main class="content">
+    <section class="hero">
+      <img src="images/prashanthi.jpg" alt="Profile Picture" class="profile-pic" />
+      <div class="intro">
+        <h1>Hello, I'm Prashanthi Gopineni</h1>
+        <p>I'm a web developer specializing in responsive and modern websites using HTML, CSS, and JavaScript.</p>
+      </div>
+    </section>
+  </main>
+
+</div>
+
+<footer>
+  <p>&copy; Prashanthi Gopineni | Portfolio</p>
+</footer>
+
+<script>
+  const sidebar = document.getElementById("sidebar");
+  const overlay = document.getElementById("overlay");
+
+  function toggleMenu() {
+    sidebar.classList.toggle("active");
+    overlay.classList.toggle("active");
+  }
+
+  function closeMenu() {
+    sidebar.classList.remove("active");
+    overlay.classList.remove("active");
+  }
+</script>
+
+</body>
+</html>

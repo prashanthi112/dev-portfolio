@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio - Contact</title>
+  <link rel="stylesheet" href="styles/common.css" />
+  <link rel="stylesheet" href="styles/contact.css" />
+</head>
+<body>
+
+<header class="mobile-header">
+  <h2 class="logo">Prashanthi</h2>
+  <div class="hamburger" onclick="toggleMenu()">☰</div>
+</header>
+
+<div class="container">
+
+  <aside class="sidebar" id="sidebar">
+    <ul>
+      <li><a href="index.html">👤 Aboutme</a></li>
+      <li><a href="skills.html">💻 Skills</a></li>
+      <li><a href="projects.html">📁 Projects</a></li>
+      <li><a href="contact.html">✉️ Contact</a></li>
+    </ul>
+  </aside>
+
+  <main class="content contact-page">
+    <div class="contact-card">
+      <h1>Contact Me</h1>
+      <p>Feel free to reach out — I’ll get back to you soon.</p>
+      <form class="contact-form" action="mailto:prashanthi.gpn@gmail.com" method="post" enctype="text/plain"></form>
+
+      <form class="contact-form">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required />
+        </div>
+
+        <div class="form-group">
+          <input type="email" placeholder="Your Email" required />
+        </div>
+
+        <div class="form-group">
+          <textarea rows="4" placeholder="Your Message" required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+  </main>
+
+</div>
+
+<footer>
+<p>&copy; Prashanthi Gopineni | Portfolio</p>
+</footer>
+
+<script>
+  function toggleMenu() {
+    document.getElementById("sidebar").classList.toggle("active");
+  }
+</script>
+
+</body>
+</html>
