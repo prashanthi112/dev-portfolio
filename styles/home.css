@@ -1,45 +1,30 @@
 .hero {
   display: flex;
-  flex-direction: column;   /* stack items vertically */
-  align-items: center;      /* center horizontally */
-  text-align: center;       /* center text */
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 18px;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
 .profile-pic {
-  width: 160px;
-  height: 160px;
+  width: clamp(120px, 30vw, 170px);
+  height: clamp(120px, 30vw, 170px);
   border-radius: 50%;
   object-fit: cover;
-  margin-bottom: 20px;      /* space between image and text */
-  border: 4px solid #222;
+  border: 4px solid #111827;
 }
 
 .intro h1 {
-  font-size: 2rem;
-  margin-bottom: 10px;
-  color: #222;
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  margin: 0;
+  color: #111827;
 }
 
 .intro p {
-  font-size: 1.1rem;
-  max-width: 600px;
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  max-width: 640px;
   margin: 0 auto;
-  color: #555;
-}
-
-/* Keep column layout even on larger screens */
-@media (min-width: 768px) {
-  .hero {
-    flex-direction: column;   /* override row */
-    text-align: center;       /* keep text centered */
-    gap: 20px;                /* spacing between image and text */
-  }
-
-  .intro h1 {
-    font-size: 2.5rem;
-  }
-
-  .intro p {
-    font-size: 1.2rem;
-  }
+  color: #374151;
 }

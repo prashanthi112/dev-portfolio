@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>My Portfolio - Projects</title>
   <link rel="stylesheet" href="styles/common.css" />
-  <link rel="stylesheet" href="styles/project.css" />
+  <link rel="stylesheet" href="styles/projects.css" />
 </head>
 <body>
 
@@ -49,10 +49,10 @@
     },
     {
       name: "git-for-beginners",
-      description: "Group project HTML, CSS.",
+      description: "Github Group project HTML, CSS and Github.",
       GitHub: "https://github.com/prashanthi112/git-for-beginners.git",
-     
     },
+    
     {
       name: "Portfolio Website",
       description: "Personal responsive portfolio using HTML, CSS, and JavaScript.",
@@ -60,37 +60,47 @@
     },
     {
       name: "Animal Zoo Website",
-      description: "Group project website using HTML and CSS and JavaScript.",
+      description: "Animal Zoo Website Group project website using HTML and CSS and JavaScript.",
       GitHub: "https://github.com/SuneethaBandaru/FG-AnimalZoo-GroupAssignment",
-     
     },
     {
       name: "Responsive Web Game",
       description: "Fun interactive game using modern UI techniques and HTML,CSS,JS.",
       GitHub: "https://github.com/prashanthi112/Responsive-Web-Game",
-   
     },
     {
       name: "PG Fitness Gym Website",
       description: "Responsive gym website design using HTML,CSS.",
       GitHub: "https://github.com/prashanthi112/PG-FITNESS-GYM",
-      
     }
   ];
 
   const projectsGrid = document.getElementById("projectsGrid");
 
   projects.forEach(project => {
+    // wrapper for title + card
+    const wrapper = document.createElement("div");
+    wrapper.className = "project-wrapper";
+
+    // project title above card
+    const title = document.createElement("h3");
+    title.className = "project-title";
+    title.textContent = project.name;
+
+
     const card = document.createElement("div");
     card.className = "project-card";
     card.innerHTML = `
-      <img src="${project.image}" alt="${project.name}" />
       <div class="project-info">
         <p>${project.description}</p>
         <a href="${project.GitHub}" target="_blank">View on GitHub</a>
       </div>
     `;
-    projectsGrid.appendChild(card);
+
+    // assemble
+    wrapper.appendChild(title);
+    wrapper.appendChild(card);
+    projectsGrid.appendChild(wrapper);
   });
 </script>
 

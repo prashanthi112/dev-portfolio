@@ -1,0 +1,130 @@
+
+.projects-page {
+  text-align: center;
+  min-height: 100vh;              
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(20px, 4vw, 40px); 
+}
+
+.projects-page h1 {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+.projects-grid {  
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   
+  gap: 20px 10px;
+  width: 100%;
+  margin: 0 auto;
+  flex: 1;                                 
+}
+
+.project-card {
+  background: bisque;
+  border: 2px solid black;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 12px;
+  overflow: hidden;                        
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer; 
+}
+
+.project-card:hover,
+.project-card:focus-within {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 22px rgba(0,0,0,0.12);
+  border-color: #cbd5e1;
+}
+
+.project-info {
+  font-size: clamp(0.8rem, 1.5vw, 0.9rem); 
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.project-info p {
+  margin: 0;
+  color: black;
+}
+
+.project-info a {
+  margin-top: auto;
+  align-self: center;
+  text-decoration: none;
+  background: #111827;
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.project-info a:hover,
+.project-info a:focus-visible {
+  background: #1f2933;
+  transform: translateY(-1px);
+}
+
+.project-title {
+  font-size: clamp(1.1rem, 3vw, 1.4rem);
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 8px;
+  text-align: center;
+  border-bottom: 2px solid #e5e7eb; 
+  padding-bottom: 1px;
+}
+
+.project-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+
+@media (max-width: 900px) {
+  .projects-page {
+    padding: 20px 12px;
+  }
+
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 600px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-page h1 {
+    font-size: 1.4rem;
+  }
+
+  .project-info a {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .projects-grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px; 
+  }
+}
